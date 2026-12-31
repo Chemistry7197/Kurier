@@ -1,8 +1,8 @@
-# Kurier for Forza Horizon 6
+# Kurier: courier mod for Forza Horizon 6
 
 **English** · [Deutsch](#deutsch)
 
-Kurier brings more life to Forza Horizon 6: delivery jobs, taxi rides, regular customers, police, your own company and a story in ten chapters. Everything appears as a HUD and menu right on top of the game.
+Kurier is a free courier mod for Forza Horizon 6 on PC. It adds delivery jobs, taxi rides, regular customers, police, your own company and a story in ten chapters. Everything appears as a HUD and menu right on top of the game.
 
 **Unofficial fan project**, not affiliated with Microsoft or Playground Games.
 
