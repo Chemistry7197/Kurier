@@ -83,6 +83,13 @@ turns that off. Only the "Glass" design takes a small, blurred picture of the
 screen as a background when the menu opens. Both stay in memory, nothing is saved
 or sent.
 
+MULTIPLAYER OVER THE INTERNET (beta)
+Only when you open or join a room. All players connect to a relay, by default the
+free public test server test.mosquitto.org, so friends never see your IP address.
+The data is encrypted with the room code: name, title, level, money, position and preset
+messages. Everyone with the code can see your position in the game. The test
+server comes without any guarantee and can be unavailable.
+
 YOUR DATA
 Right click the icon, "Open data folder". It holds your progress, daily copies in
 the folder "sicherung" and, if something goes wrong, kurier_fehler.txt.

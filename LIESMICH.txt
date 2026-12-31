@@ -85,6 +85,13 @@ Hand" schaltet das ab. Nur im Design "Glas" nimmt es beim Öffnen vom Menü ein
 kleines, unscharfes Bild vom Bildschirm als Hintergrund. Beides bleibt im
 Arbeitsspeicher, nichts davon wird gespeichert oder verschickt.
 
+MULTIPLAYER ÜBER DAS INTERNET (Beta)
+Nur wenn du einen Raum öffnest oder beitrittst. Alle verbinden sich mit einem
+Vermittler, voreingestellt ist der freie Testserver test.mosquitto.org. Freunde
+sehen deine IP-Adresse deshalb nie. Name, Titel, Level, Geld, Position und Nachrichten
+sind mit dem Raumcode verschlüsselt. Wer den Code hat, sieht deine Position im
+Spiel. Der Testserver ist ohne Garantie und kann ausfallen.
+
 DEINE DATEN
 Rechtsklick auf das Symbol, "Datenordner öffnen". Dort liegen Spielstand, tägliche
 Kopien im Ordner "sicherung" und bei Problemen kurier_fehler.txt.

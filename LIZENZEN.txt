@@ -1,11 +1,27 @@
-﻿Orte auf der Karte (kurier_ziele, kurier_tankstellen, kurier_werkstaetten,
+﻿SOURCES AND LICENCES / QUELLEN UND LIZENZEN
+
+English summary, details below in German and in the original licence texts:
+- Place coordinates: community map of Horizon Club Scene and FH6 Live Map
+  (vasyadiagnost). Only coordinates, checked and partly moved. Names are our own.
+- Road lines: forza-infotainment (KlibrDM, MIT), originally forzagarage.com/map.
+- Region borders: LazyForza (Laz2y, MIT). Car names: fh6-tel (BanHammer, MIT).
+- PySide6 and Qt: LGPL 3, unmodified in _internal/PySide6 and replaceable.
+- Python: PSF. Fonts: based on Inter 4.0 and Noto Sans CJK JP, SIL OFL 1.1.
+- Some icons: Phosphor Icons, MIT.
+- Characters, artwork and sounds: made for Kurier with the help of AI.
+Forza Horizon is a trademark of Microsoft. Kurier is an unofficial fan project
+and contains no files, pictures, fonts, logos or sounds from the game.
+Did we use something of yours and you don't want that? Tell us, we remove it.
+
+--------------------------------------------------------------------------------
+
+Orte auf der Karte (kurier_ziele, kurier_tankstellen, kurier_werkstaetten,
 kurier_blitzer, kurier_ortsnamen)
 Positionen aus der Community-Karte von Horizon Club Scene,
 https://horizonclubscene.com/map, Blitzer und einige Sehenswürdigkeiten aus der
 FH6 Live Map, https://github.com/vasyadiagnost/Forza-Horizon-6-Live-Map.
 Übernommen sind nur die Koordinaten, geprüft und teils verschoben. Die deutschen
-Namen sind eigene. Eine ausdrückliche Lizenz nennt die Karte nicht, vor einer
-Veröffentlichung bitte dort nachfragen.
+Namen sind eigene. Eine ausdrückliche Lizenz nennt die Karte nicht.
 
 
 Autonamen (autos.json)
