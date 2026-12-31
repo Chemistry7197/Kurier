@@ -19,8 +19,7 @@ KURIER ALS PROGRAMM
 3. Im Ordner "fertig" liegt Kurier-0.17.0.zip zum Weitergeben. Die Karte wird
    mit eingepackt.
 Nach jeder Änderung an Code oder Karte neu bauen. Die Versionsnummer steht in
-kurier_pfade.py. Was neu ist, kommt oben in CHANGELOG.txt, auf Nexus kannst du
-den Text dort in den Changelog kopieren.
+kurier_pfade.py. Was neu ist, kommt oben in CHANGELOG.txt.
 
 SPIELSTAND
 Dein Programm auf dem Desktop benutzt Spielstand und Karte aus C:\fh6-kurier und
@@ -81,11 +80,3 @@ Figur          PNG unter demselben Namen in bilder: durchsichtiger Hintergrund,
 Symbol         weiß auf durchsichtig, bilder/sym_name.png. Die Farbe kommt vom
                Code.
 Ton            WAV mit 16 Bit, 48000 Hz, Stereo, gleicher Name in toene.
-
-NEXUS MODS
-Vor dem Veröffentlichen bei Horizon Club Scene fragen, ob du die Positionen aus
-ihrer Karte benutzen darfst, und bei forzagarage.com wegen der Straßenlinien.
-Beide in der Beschreibung nennen. Einzelheiten stehen in LIZENZEN.txt.
-KI-Nutzung angeben (AI-Generated Content), LIZENZEN.txt mitliefern, keine
-Logos, Bilder, Schriften oder Töne aus Forza benutzen und dazuschreiben, dass es
-ein inoffizielles Fanprojekt ist.
