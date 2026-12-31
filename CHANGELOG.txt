@@ -10,6 +10,7 @@ New
   Settings, Display, Language.
 - Numbers follow the language, for example 1,500 or 1.500.
 - English manual (README.txt).
+- One more petrol station on the map.
 
 0.16.0 (2026-12-30)
 New
@@ -56,6 +57,7 @@ Neu
   ändern kannst du sie unter Einstellungen, Anzeige, Sprache.
 - Zahlen passen zur Sprache, zum Beispiel 1.500 oder 1,500.
 - Englische Anleitung (README.txt).
+- Eine weitere Tankstelle auf der Karte.
 
 0.16.0 (30.12.2026)
 Neu
