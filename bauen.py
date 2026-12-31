@@ -77,9 +77,10 @@ def befehl(version):
              "--icon", HIER / "kurier.ico", "--version-file", version,
              "--distpath", BAU / "dist", "--workpath", BAU / "arbeit",
              "--specpath", BAU]
-    for datei in ("autos.json", "strassen.json", "kurier.ico", "LIESMICH.txt",
-                  "LIZENZEN.txt", "CHANGELOG.txt"):
+    for datei in ("autos.json", "strassen.json", "kurier.ico", "README.txt",
+                  "LIESMICH.txt", "LIZENZEN.txt", "CHANGELOG.txt"):
         teile += ["--add-data", f"{HIER / datei};."]
+    teile += ["--add-data", f"{HIER / 'sprachen'};sprachen"]
     for ordner in ("bilder", "schrift", "toene"):
         teile += ["--add-data", f"{BAU / ordner};{ordner}"]
     teile += ["--add-data", f"{BAU / 'karte'};karte"]
@@ -169,7 +170,8 @@ def main():
         sys.exit(f"Die EXE startet nicht richtig ({test}). Schick mir "
                  r"%LOCALAPPDATA%\Kurier\kurier_fehler.txt und bau_protokoll.txt.")
 
-    for datei in ("LIESMICH.txt", "LIZENZEN.txt", "CHANGELOG.txt"):
+    for datei in ("README.txt", "LIESMICH.txt", "LIZENZEN.txt",
+                  "CHANGELOG.txt"):
         shutil.copy2(HIER / datei, programm / datei)
     shutil.rmtree(FERTIG, ignore_errors=True)
     FERTIG.mkdir()

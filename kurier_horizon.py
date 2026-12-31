@@ -32,6 +32,7 @@ import kurier_hud
 import kurier_mp
 import kurier_pedal
 import kurier_pfade
+import kurier_sprache as sprache
 import kurier_stil
 import kurier_strassen
 import kurier_ton
@@ -329,10 +330,11 @@ def symbol_unten(app, menue_auf):
     for text, aktion in (
             ("Menü öffnen", menue_auf),
             ("Datenordner öffnen", lambda: os.startfile(kurier_pfade.DATEN)),
-            ("Anleitung", lambda: os.startfile(texte / "LIESMICH.txt")),
+            ("Anleitung", lambda: os.startfile(
+                texte / ("LIESMICH.txt" if sprache.aktiv == "de" else "README.txt"))),
             ("Was ist neu?", lambda: os.startfile(texte / "CHANGELOG.txt")),
             ("Kurier beenden", app.quit)):
-        menue.addAction(text).triggered.connect(lambda *_, a=aktion: a())
+        menue.addAction(sprache.t(text)).triggered.connect(lambda *_, a=aktion: a())
     symbol = QSystemTrayIcon(app.windowIcon(), app)
     symbol.setToolTip(f"Kurier {kurier_pfade.VERSION}")
     symbol.setContextMenu(menue)
@@ -358,6 +360,8 @@ def main():
     kurier_pfade.DATEN.mkdir(parents=True, exist_ok=True)
     if pruefen and kurier_pfade.EXE:  # ist alles eingepackt?
         for teil in ("autos.json", "strassen.json", "kurier.ico",
+                     *(f"sprachen/{kurz}.json" for kurz in sprache.SPRACHEN
+                       if kurz != "de"),
                      *(f"karte/{name}" for name in kurier_pfade.KARTE)):
             if not (kurier_pfade.PROGRAMM / teil).exists():
                 raise FileNotFoundError(teil)
@@ -369,10 +373,12 @@ def main():
     try:
         sock.bind(("0.0.0.0", 0 if pruefen else pro.basis.PORT))
     except OSError:
+        sprache.setzen(pro.lies(km.DATEI, {}).get("sprache", "auto"))
         QMessageBox.warning(
-            None, "Kurier", "Kurier läuft schon oder ein anderes Programm benutzt "
-            f"Port {pro.basis.PORT}.\n\nBeende es zuerst. Kurier findest du unten "
-            "rechts neben der Uhr.")
+            None, "Kurier", sprache.t(
+                "Kurier läuft schon oder ein anderes Programm benutzt "
+                f"Port {pro.basis.PORT}.\n\nBeende es zuerst. Kurier findest du "
+                "unten rechts neben der Uhr."))
         sys.exit(0)
     sock.setblocking(False)
     spiel = Spiel()
@@ -625,6 +631,7 @@ if __name__ == "__main__":
         fehler_melden(*sys.exc_info())
         if "--pruefen" not in sys.argv:
             ctypes.windll.user32.MessageBoxW(
-                None, "Kurier konnte nicht starten. Die Einzelheiten stehen in\n"
-                f"{pro.KALIB.with_name('kurier_fehler.txt')}", "Kurier", 0x10)
+                None, sprache.t(
+                    "Kurier konnte nicht starten. Die Einzelheiten stehen in\n"
+                    f"{pro.KALIB.with_name('kurier_fehler.txt')}"), "Kurier", 0x10)
         sys.exit(1)

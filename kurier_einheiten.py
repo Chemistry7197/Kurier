@@ -1,6 +1,8 @@
 """Einheiten: rechnet nur die Anzeige um, gespeichert wird immer metrisch."""
 import re
 
+import kurier_sprache as sprache
+
 MEILE, YARD = 1609.344, 0.9144
 TANK = {"liter": 60.0, "gallonen": 60.0 / 3.785}  # Größe des Tanks
 
@@ -19,8 +21,8 @@ IMPERIAL = {"e_strecke": "mi", "e_tempo": "mph", "e_tank": "gallonen"}
 
 
 def komma(text):
-    """Deutsche Schreibweise: 4,3 statt 4.3"""
-    return text.replace(".", ",")
+    """4,3 oder 4.3, je nach Sprache"""
+    return sprache.dezimal(text)
 
 
 class Einheiten:
@@ -103,6 +105,6 @@ class Einheiten:
         if "€" not in text:
             return text
         text = re.sub(r"(?<![\d.,])\d{4,}(?= €)",
-                      lambda m: f"{int(m[0]):,}".replace(",", "."), text)
-        text = re.sub(r"(?<!\w)-(?=[\d.]+ €)", "−", text)  # richtiges Minus
+                      lambda m: sprache.tausend(m[0]), text)
+        text = re.sub(r"(?<!\w)-(?=[\d.,\u00a0]+ €)", "−", text)  # richtiges Minus
         return text.replace("€", self.opt["e_geld"])

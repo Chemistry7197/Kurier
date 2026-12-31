@@ -5,6 +5,7 @@ import kurier_bilder
 import kurier_grind as grind
 import kurier_leben as leben
 import kurier_pro as pro
+import kurier_sprache as sprache
 import kurier_stil as stil
 from horizon_basis import schauen
 from horizon_menue import LINKS, OBEN, RECHTS, UNTEN
@@ -392,7 +393,7 @@ class Karriere:
         schnitt = s.sterne / s.fahrten if s.fahrten else 0
         werte = [("kurier", "Lieferungen", zahl(s.fahrten)),
                  ("stern", "Sterne im Schnitt",
-                  f"{schnitt:.2f}".replace(".", ",") if s.fahrten else "–"),
+                  f"{schnitt:.2f}".replace(".", sprache.komma) if s.fahrten else "–"),
                  ("tempo", "Mit Auftrag gefahren",
                   f"{zahl(e.km(z.get('km', 0)))} {e.weit}"),
                  ("haken_kreis", "Ohne Crash", zahl(z.get("sauber", 0))),

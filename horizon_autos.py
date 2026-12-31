@@ -4,6 +4,7 @@ import kurier_fahrt as fahrt
 import kurier_klasse
 import kurier_leben as leben
 import kurier_pro as pro
+import kurier_sprache as sprache
 from horizon_basis import schauen
 from horizon_menue import LINKS, OBEN, RECHTS, UNTEN
 from kurier_stil import WEISS, euro, gross, zahl
@@ -209,7 +210,7 @@ class Autos:
                    art="titel")
             self.plakette(t, LINKS + 32, OBEN + 78, 64, v2.PI_LIMIT[s.stufe])
             t.text(LINKS + 232, OBEN + 110, f"{s.lizenz_lohn():.2f}-facher Lohn"
-                   .replace(".", ","), 27, art="fett")
+                   .replace(".", sprache.komma), 27, art="fett")
             self.leiter(t, LINKS + 32, OBEN + 182, 891, a and a["pi"], h=20)
         x = LINKS + 970
         ab, preis = (0, 0) if voll else (v2.AB_LEVEL[s.stufe],

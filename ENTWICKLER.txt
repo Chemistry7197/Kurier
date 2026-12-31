@@ -16,7 +16,7 @@ KURIER ALS PROGRAMM
 1. Kurier beenden (F10), dann "Exe bauen.bat" doppelklicken.
 2. Danach liegt "Kurier" auf dem Desktop. Es läuft ohne schwarzes Fenster und
    beendet sich mit F10 oder über das Symbol neben der Uhr.
-3. Im Ordner "fertig" liegt Kurier-0.16.0.zip zum Weitergeben. Die Karte wird
+3. Im Ordner "fertig" liegt Kurier-0.17.0.zip zum Weitergeben. Die Karte wird
    mit eingepackt.
 Nach jeder Änderung an Code oder Karte neu bauen. Die Versionsnummer steht in
 kurier_pfade.py. Was neu ist, kommt oben in CHANGELOG.txt, auf Nexus kannst du
@@ -43,6 +43,7 @@ Ein Ziel ohne Namen heißt wie sein Gebiet.
 WO WAS STEHT
 kurier_orte.py       Gebiete, Grenzen und Ortsnamen
 kurier_strassen.py   Navigation: Route planen, Ansagen
+kurier_sprache.py    Übersetzen, Zahlen je Sprache
 kurier_stil.py       feste Farben, Bewegungen
 kurier_thema.py      Farben der Designs Hell, Dunkel, Glas und Eigenes
 kurier_stift.py      zeichnet mit Qt
@@ -65,6 +66,13 @@ Werte zum Einstellen stehen oben in kurier_himmel.py.
 LIZENZEN UND KLASSEN
 Grenzen, Preise und Level der Lizenzen stehen oben in fh6_kurier_v2.py. Klassen
 und ihre Farben stehen in kurier_klasse.py, das erwartete Tempo in kurier_pro.py.
+
+SPRACHEN
+Im Code stehen die deutschen Texte, übersetzt wird erst beim Zeichnen. In
+sprachen/en.json steht links der deutsche Text, rechts die Übersetzung, {} ist
+ein Platzhalter. Neuer Text im Code: in allen vier Dateien ergänzen, sonst
+bleibt er deutsch. Neue Sprache: Datei kopieren, übersetzen und in
+kurier_sprache.py unter SPRACHEN und WINDOWS eintragen.
 
 BILDER UND TÖNE TAUSCHEN
 Figur          PNG unter demselben Namen in bilder: durchsichtiger Hintergrund,

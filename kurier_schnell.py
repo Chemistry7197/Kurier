@@ -3,6 +3,7 @@ import math
 
 import kurier_bilder
 import kurier_handel as handel
+import kurier_sprache as sprache
 
 laden, leben, pro = handel.laden, handel.leben, handel.pro
 SICHTBAR = 6  # so viele Zeilen passen ins Bild
@@ -168,7 +169,7 @@ class Schnell:
                              symbol="kanister"))
         if hier:
             art, ort = hier
-            preis = f"{laden.GESCHAEFTE[art]:,} €".replace(",", ".")
+            preis = f"{sprache.tausend(laden.GESCHAEFTE[art])} €"
             e.append(Eintrag("Tankstelle kaufen" if art == "Tankstelle"
                              else "Werkstatt kaufen",
                              lambda: s.geschaeft_kaufen(art, ort),
@@ -207,7 +208,7 @@ class Schnell:
         e = [Eintrag(o["typ"], lambda i=i: nehmen(i),
                      f"{s.adresse(o['stationen'][-1])}, "
                      f"{s.einheit.strecke(o['strecke'])}",
-                     f"{s.schaetzung(o):,} €".replace(",", "."),
+                     f"{sprache.tausend(s.schaetzung(o))} €",
                      pro.JOBS[o["typ"]][0], symbol=kurier_bilder.JOBS[o["typ"]])
              for i, o in enumerate(s.angebote)]
         if not s.auftrag:
@@ -267,7 +268,7 @@ class Schnell:
         return "Kaufen, je 2 Stück", [
             Eintrag(w, lambda w=w: s.handeln(w, 2),
                     f"{s.ware.get(w, 0)} dabei",
-                    f"{s.warenpreis(hier, w):,} €".replace(",", "."), bleibt=True,
+                    f"{sprache.tausend(s.warenpreis(hier, w))} €", bleibt=True,
                     symbol="tasche")
             for w in handel.WAREN] if hier else []
 
@@ -276,7 +277,7 @@ class Schnell:
         return "Verkaufen, je Ware alles", [
             Eintrag(f"{n}x {w}", lambda w=w, n=n: s.handeln(w, -n),
                     f"bezahlt {s.einkauf.get(w, 0):.0f} € je Stück",
-                    f"{s.warenpreis(hier, w, True):,} €".replace(",", "."),
+                    f"{sprache.tausend(s.warenpreis(hier, w, True))} €",
                     bleibt=True, symbol="muenzen")
             for w, n in s.ware.items() if n] if hier else []
 

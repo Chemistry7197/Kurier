@@ -7,6 +7,7 @@ import kurier_grind as grind
 import kurier_laden as laden
 import kurier_leben as leben
 import kurier_pro as pro
+import kurier_sprache as sprache
 import kurier_stil as stil
 from horizon_menue import Menue, raster
 from kurier_stil import BLAU, GELB, LIMETTE, SCHWARZ, WEISS, euro, gross, uhr, zahl
@@ -279,7 +280,7 @@ class Hub(Menue):
                    WEISS, "r", "fett")
             schnitt = s.sterne / s.fahrten if s.fahrten else 0
             werte = [("Lieferungen", zahl(s.fahrten)),
-                     ("Sterne im Schnitt", f"{schnitt:.1f}".replace(".", ",")
+                     ("Sterne im Schnitt", f"{schnitt:.1f}".replace(".", sprache.komma)
                       if s.fahrten else "–"),
                      ("Meilen" if s.einheit.weit == "mi" else "Kilometer",
                       zahl(s.einheit.km(s.zahlen.get("km", 0)))),

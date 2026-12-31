@@ -1,5 +1,61 @@
-﻿KURIER: was ist neu?
-Die neueste Version steht oben.
+﻿KURIER: What's new? / Was ist neu?
+Newest version first. Deutsch steht weiter unten.
+
+==================== ENGLISH ====================
+
+0.17.0 (2026-12-31)
+New
+- Kurier now speaks English, German, Spanish, French and Portuguese: menu, HUD
+  and all conversations. It follows your Windows language, or choose one under
+  Settings, Display, Language.
+- Numbers follow the language, for example 1,500 or 1.500.
+- English manual (README.txt).
+
+0.16.0 (2026-12-30)
+New
+- Navigation for almost every road on the map. The arrow always shows the next
+  junction, with a hint below it, for example "In 120 m turn right".
+- "Please turn around" when you drive the wrong way. Miss a junction and you get
+  a new route at once.
+- All 22 sounds are new, now in stereo with room sound. The speed camera sounds
+  like a camera, the siren like a Japanese patrol car.
+- Several sounds can ring out at the same time instead of cutting each other off.
+- Three more mechanics on the map.
+- This list. You also find it by right clicking the icon next to the clock.
+Changed
+- Normal corners no longer cost pay. Only longer slides do, 15 % at most.
+- The classic car bonus is no longer lost after two fast corners.
+Fixed
+- Bridges no longer count as junctions of the road below.
+- The borders of the regions are right. Nangan no longer starts in the middle of
+  Tokyo.
+- The siren and the job sound sometimes stayed silent after the first time.
+- The warning now sounds every time you approach a speed camera, not just once.
+
+0.15.0 (2026-12-30)
+New
+- All 62 characters redrawn, the large ones with hands and gestures.
+
+0.14.0 (2026-12-29)
+New
+- Ready-made places across the map: 128 named destinations, 14 petrol stations,
+  19 mechanics and 30 speed cameras.
+- Jobs in three lengths that suit the speed of your car. Recent destinations are
+  not repeated right away.
+Fixed
+- Kurier offered a taxi shift and then said there were no jobs nearby.
+
+Older versions are listed in the German part.
+
+==================== DEUTSCH ====================
+
+0.17.0 (31.12.2026)
+Neu
+- Kurier spricht jetzt Englisch, Deutsch, Spanisch, Französisch und
+  Portugiesisch: Menü, HUD und alle Gespräche. Es nimmt die Sprache von Windows,
+  ändern kannst du sie unter Einstellungen, Anzeige, Sprache.
+- Zahlen passen zur Sprache, zum Beispiel 1.500 oder 1,500.
+- Englische Anleitung (README.txt).
 
 0.16.0 (30.12.2026)
 Neu

@@ -8,6 +8,7 @@ import time
 from contextlib import contextmanager
 from dataclasses import dataclass
 
+import kurier_sprache as sprache
 import kurier_stil as stil
 from kurier_stil import SCHWARZ, WEISS
 
@@ -81,16 +82,17 @@ class Flaeche:
 
     # ---------- Text ----------
     def breite(self, inhalt, groesse, art="text"):
+        inhalt = sprache.t(inhalt)
         if TASTE.search(inhalt):
             return sum(self.kappe_breite(teil, groesse * 0.9) if i % 2
-                       else self.breite(teil, groesse, art)
+                       else self.breite(sprache.Fertig(teil), groesse, art)
                        for i, teil in enumerate(TASTE.split(inhalt)))
         return self.st.breite(inhalt, groesse * self.f, art) / self.f
 
     def text(self, x, y, inhalt, groesse, farbe="tinte", anker="l", art="text",
              alpha=1.0, platz=0, schatten=False):
         """platz = höchstens so breit, sonst kleiner und zuletzt gekürzt."""
-        inhalt = str(inhalt)
+        inhalt = sprache.t(inhalt if isinstance(inhalt, str) else str(inhalt))
         if platz and self.breite(inhalt, groesse, art) > platz:
             kleiner = stil.passend(self, inhalt, groesse, platz, art,
                                    groesse * 0.76)
@@ -106,6 +108,7 @@ class Flaeche:
                     x += self.kappe(x, y, teil, groesse * 0.9, farbe,
                                     stil.auf(farbe), alpha)
                 elif teil:
+                    teil = sprache.Fertig(teil)
                     self.text(x, y, teil, groesse, farbe, "l", art, alpha, 0,
                               schatten)
                     x += self.breite(teil, groesse, art)
@@ -134,8 +137,8 @@ class Flaeche:
         zeilen = stil.umbruch(self, inhalt, groesse, breite, art)
         if len(zeilen) > hoechstens:
             zeilen = zeilen[:hoechstens]
-            zeilen[-1] = stil.kuerzen(self, zeilen[-1] + " …", groesse, breite,
-                                      art)
+            zeilen[-1] = stil.kuerzen(
+                self, sprache.Fertig(zeilen[-1] + " …"), groesse, breite, art)
         for i, text in enumerate(zeilen):
             self.text(x, y + i * groesse * zeile, text, groesse, farbe, art=art,
                       alpha=alpha)

@@ -1,5 +1,6 @@
 ﻿KURIER für Forza Horizon 6
 Inoffizielles Fanprojekt, nicht mit Microsoft oder Playground Games verbunden.
+English manual: README.txt
 
 START
 1. In Forza: Einstellungen, HUD und Gameplay, Data Out AN,
@@ -62,6 +63,10 @@ Schäden        Bremsen kaputt: nur Handbremse. Tank leer: ausrollen lassen.
 Abschleppen    F7, anhalten, 15 Sekunden warten. Dann auf der Forza-Karte den
                Wegpunkt auf die Werkstatt setzen und mit C, dann 2 AutoDrive
                starten (Controller: Steuerkreuz unten, dann links).
+
+SPRACHE
+Kurier nimmt die Sprache von Windows. Ändern: Einstellungen, Anzeige, Sprache.
+Zur Wahl stehen English, Deutsch, Español, Français und Português.
 
 AUSSEHEN
 Einstellungen, Design: Hell, Dunkel, Glas oder eigene Farben. Unter Anzeige

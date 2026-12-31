@@ -6,6 +6,7 @@ import math
 import time
 
 import kurier_leben as leben
+import kurier_sprache as sprache
 
 km, glas, pro = leben.km, leben.glas, leben.pro
 DATEI = pro.KALIB.with_name("kurier_laden.json")
@@ -61,7 +62,7 @@ class Laden(leben.Leben):
 
     def bezahle(self, preis, wofuer):
         if self.konto < preis:
-            fehlt = f"{preis - self.konto:,}".replace(",", ".")
+            fehlt = sprache.tausend(preis - self.konto)
             self.meldung = f"Dir fehlen {fehlt} € für {wofuer}"
             return False
         self.konto -= preis

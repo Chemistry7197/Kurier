@@ -1,6 +1,7 @@
 """Einstellungen: Anzeige, Spiel, Design, Einheiten und Steuerung."""
 import kurier_einheiten
 import kurier_menu as km
+import kurier_sprache as sprache
 import kurier_stil as stil
 import kurier_tasten
 import kurier_thema
@@ -12,6 +13,9 @@ AN_AUS = ([True, False], ["An", "Aus"])
 MAL = ([False, 1, 2, 3], ["Aus", "Einfach", "Zweifach", "Dreifach"])
 # Schlüssel: (Name, Werte, Anzeigetexte, Erklärung)
 ANZEIGE = {
+    "sprache": ("Sprache", ["auto", *sprache.SPRACHEN],
+                ["Wie Windows", *map(sprache.Fertig, sprache.SPRACHEN.values())],
+                "Menü, HUD und alle Gespräche."),
     "groesse": ("HUD-Größe", [0.8, 1.0, 1.2], ["Klein", "Normal", "Groß"],
                 "Wie groß Auftrag, Meldungen und Anzeigen beim Fahren sind."),
     "deckkraft": ("HUD-Deckkraft", [0.7, 0.85, 0.96], ["70 %", "85 %", "96 %"],
@@ -106,6 +110,8 @@ class Optionen:
         alt = self.spiel.opt[schluessel]
         i = werte.index(alt) if alt in werte else 0
         self.spiel.opt[schluessel] = werte[(i + schritt) % len(werte)]
+        if schluessel == "sprache":
+            sprache.setzen(self.spiel.opt[schluessel])
         self.sichern()
 
     def einheiten(self, satz):

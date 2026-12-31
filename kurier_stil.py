@@ -5,6 +5,8 @@ Die Farben vom Menü (hell, dunkel ...) stehen in kurier_thema.py.
 import math
 import re
 
+import kurier_sprache as sprache
+
 SCHWARZ, WEISS = "#0a0a0c", "#ffffff"
 LIMETTE, PINK, GELB = "#d0f531", "#ff2d87", "#ffd200"  # die drei Signalfarben
 BLAU, ROT, GRUEN = "#35d6ff", "#ff3b3b", "#1fbf62"
@@ -48,11 +50,11 @@ def auf(farbe):
 # ---------- Texte ----------
 def euro(wert):
     """Tausenderpunkte. Das € tauscht der Stift gegen die gewählte Währung."""
-    return f"{int(wert):,} €".replace(",", ".")
+    return f"{sprache.tausend(wert)} €"
 
 
 def zahl(wert):
-    return f"{int(wert):,}".replace(",", ".")
+    return sprache.tausend(wert)
 
 
 def uhr(sekunden):
@@ -62,19 +64,19 @@ def uhr(sekunden):
 
 def gross(text):
     """GROSSBUCHSTABEN, dabei wird aus ß ein ẞ statt SS."""
-    return text.replace("ß", "ẞ").upper()
+    return sprache.Fertig(sprache.t(text).replace("ß", "ẞ").upper())
 
 
 def umbruch(t, text, groesse, breite, art="text"):
     """Text in Zeilen teilen, die in die Breite passen. t misst die Breite."""
     zeilen = [""]
-    for wort in re.findall(r"(?:⟦[^⟧]*⟧|\S)+", text):  # Tasten nie trennen
-        neu = f"{zeilen[-1]} {wort}".strip()
+    for wort in re.findall(r"(?:⟦[^⟧]*⟧|[^ \n])+", sprache.t(text)):  # Tasten nie trennen
+        neu = sprache.Fertig(f"{zeilen[-1]} {wort}".strip())
         if zeilen[-1] and t.breite(neu, groesse, art) > breite:
             zeilen.append(wort)
         else:
             zeilen[-1] = neu
-    return zeilen
+    return [sprache.Fertig(zeile) for zeile in zeilen]
 
 
 def passend(t, text, groesse, breite, art="fett", kleinste=0.0):
@@ -85,11 +87,13 @@ def passend(t, text, groesse, breite, art="fett", kleinste=0.0):
 
 def kuerzen(t, text, groesse, breite, art="fett"):
     """Zu langen Text mit … abschneiden."""
+    text = sprache.t(text)
     if t.breite(text, groesse, art) <= breite:
         return text
-    while len(text) > 1 and t.breite(text + "…", groesse, art) > breite:
+    while len(text) > 1 and t.breite(
+            sprache.Fertig(text + "…"), groesse, art) > breite:
         text = text[:-1].rstrip()
-    return re.sub("⟦[^⟧]*$", "", text).rstrip() + "…"  # keine halbe Taste
+    return sprache.Fertig(re.sub("⟦[^⟧]*$", "", text).rstrip() + "…")  # keine halbe Taste
 
 
 # ---------- Formen als Punkte ----------
