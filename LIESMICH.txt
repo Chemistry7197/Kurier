@@ -1,0 +1,89 @@
+﻿KURIER für Forza Horizon 6
+Inoffizielles Fanprojekt, nicht mit Microsoft oder Playground Games verbunden.
+
+START
+1. In Forza: Einstellungen, HUD und Gameplay, Data Out AN,
+   IP 127.0.0.1, Port 5607.
+2. Kurier.exe starten. Unten rechts neben der Uhr erscheint das Symbol.
+3. In Forza losfahren. Das HUD erscheint von selbst.
+
+Windows warnt beim ersten Start, weil das Programm keine gekaufte Signatur hat:
+"Weitere Informationen", dann "Trotzdem ausführen".
+
+TASTEN BEIM FAHREN (änderbar unter Einstellungen, Steuerung)
+F7          Schnellmenü öffnen, zurück
+Bild auf/ab wählen
+F5          bestätigen
+Einfg       Menü
+F3          HUD aus und an
+F10         Kurier beenden
+
+TASTEN IM MENÜ
+Pfeiltasten auswählen und Werte ändern
+Enter       öffnen, kaufen
+Esc         zurück, am Ende schließen
+Bild auf/ab nächster Reiter
+Mit der Maus geht alles auch, Rechtsklick geht zurück.
+
+SO GEHT ES
+Startauto      Du beginnst mit einem Auto bis PI 100, zum Beispiel VW Beetle
+               1963, BMW Isetta oder Wuling Mini EV. Einsteigen, Eigenschaft
+               wählen, los.
+Lizenzen       Autos, Lizenzen. Zehn Stufen: PI 100, 200 und so weiter bis 999.
+               Jede kostet Geld und braucht ein Level, dafür steigt der Lohn.
+               Die Zeit für einen Auftrag richtet sich nach dem PI des Autos.
+Aufträge       F7, Jobbörse. Zum Ziel fahren und anhalten. Bis zu drei Sterne:
+               pünktlich ankommen und nirgends anstoßen. Kurven kosten nichts,
+               nur längeres Rutschen: höchstens 15 % vom Lohn. Torten, Patienten
+               und Ähnliches mögen auch sehr harte Kurven nicht.
+Navigation     Kurier kennt die Straßen der ganzen Karte. Links steht der Pfeil
+               für die nächste Kreuzung, darunter der Hinweis. "Bitte wenden"
+               heißt: Du fährst gerade in die falsche Richtung.
+Polizei        Ab 30 km/h über dem Blitzer-Limit. Erst 700 m Vorsprung holen,
+               dann bremsen und unter 100 km/h bleiben oder das Gebiet verlassen.
+Nachtschicht   F7, nur wenn es im Spiel dunkel ist. Kurier erkennt das beim
+               Fahren am Himmel, nach ungefähr einer Minute. Klappt das nicht:
+               Einstellungen, Spiel, Nacht erkennen auf "Von Hand".
+Taxischicht    F7. Der Wunsch des Fahrgasts bestimmt das Trinkgeld.
+Schwarzmarkt   Shop, Schwarzmarkt. Billig kaufen, woanders verkaufen.
+Kredit         Shop, Kredit. 25 % jeder Lieferung zahlen ihn ab.
+Mitarbeiter    Mein Kurier, Firma. Eine Aushilfe ab Level 6, fünf mit eigener
+               Firma.
+Dein Auto      Autos, Mein Auto. Klasse, PI und Bestwerte misst Kurier beim
+               Fahren. Nach einem Umbau mit anderem PI misst es neu.
+Sammlung       Autos, Sammlung. Anklicken benennt ein Auto um.
+Konvoi         F7, allein mit LKW oder mit Freunden im Umkreis von 300 m.
+Räuberjagd     F7, Freunde. Du lieferst, die anderen müssen dich einholen.
+AutoDrive      Geht auch bei Aufträgen. Für die Zeit, die es fährt, gibt es den
+               halben Lohn.
+Schäden        Bremsen kaputt: nur Handbremse. Tank leer: ausrollen lassen.
+               Platten: höchstens 50 km/h. Sonst geht Lohn verloren und nach
+               10 Sekunden der Auftrag.
+Abschleppen    F7, anhalten, 15 Sekunden warten. Dann auf der Forza-Karte den
+               Wegpunkt auf die Werkstatt setzen und mit C, dann 2 AutoDrive
+               starten (Controller: Steuerkreuz unten, dann links).
+
+AUSSEHEN
+Einstellungen, Design: Hell, Dunkel, Glas oder eigene Farben. Unter Anzeige
+stellst du Größe und Deckkraft vom HUD ein und wo die Auftragskarte sitzt.
+
+AUTO WIRKLICH ABBREMSEN (ausgeschaltet)
+Einstellungen, Spiel. Kurier tippt dann bei Schäden die Bremstaste in Forza an.
+Die Bremse muss dort auf der Tastatur auf S liegen, sonst unter Steuerung ändern.
+In Rennen passiert nichts. Von Forza nicht bestätigt, Nutzung auf eigenes Risiko.
+
+WAS KURIER NICHT TUT
+Es ändert keine Spieldateien, liest keinen Speicher und verändert das Spiel nicht.
+Es liest die Daten, die Forza über Data Out selbst sendet. Dazu misst es alle paar
+Sekunden, wie hell zwei kleine Stellen oben im Bild sind (Tag oder Nacht). "Von
+Hand" schaltet das ab. Nur im Design "Glas" nimmt es beim Öffnen vom Menü ein
+kleines, unscharfes Bild vom Bildschirm als Hintergrund. Beides bleibt im
+Arbeitsspeicher, nichts davon wird gespeichert oder verschickt.
+
+DEINE DATEN
+Rechtsklick auf das Symbol, "Datenordner öffnen". Dort liegen Spielstand, tägliche
+Kopien im Ordner "sicherung" und bei Problemen kurier_fehler.txt.
+Was sich geändert hat, zeigt ein Rechtsklick auf das Symbol, "Was ist neu?".
+Von vorn beginnen: Einstellungen, Spiel, "Karriere neu anfangen".
+Der alte Stand bleibt im Ordner "alter_stand".
+Entfernen: Kurier beenden, Programmordner und Datenordner löschen.

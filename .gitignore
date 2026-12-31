@@ -1,0 +1,21 @@
+# Spielstand und persönliche Einstellungen
+kurier_*.json
+!kurier_ziele.json
+!kurier_tankstellen.json
+!kurier_werkstaetten.json
+!kurier_blitzer.json
+!kurier_ortsnamen.json
+sicherung/
+alter_stand/
+Spielstand*.zip
+kurier_fehler.txt
+CLAUDE.md
+
+# Beim Bauen erzeugt
+bau/
+fertig/
+bau_protokoll.txt
+*.spec
+kurier_horizon.zip
+__pycache__/
+*.pyc

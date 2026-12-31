@@ -1,0 +1,74 @@
+﻿KURIER: was ist neu?
+Die neueste Version steht oben.
+
+0.16.0 (30.12.2026)
+Neu
+- Navigation für fast alle Straßen der Karte. Der Pfeil zeigt immer die nächste
+  Abzweigung, darunter steht der Hinweis, zum Beispiel "In 120 m rechts abbiegen".
+- "Bitte wenden", wenn du in die falsche Richtung fährst. Wer eine Abzweigung
+  verpasst, bekommt sofort eine neue Route.
+- Alle 22 Töne neu, jetzt in Stereo und mit Raumklang. Der Blitzer klingt wie eine
+  Kamera, die Sirene wie ein japanischer Streifenwagen.
+- Mehrere Töne klingen gleichzeitig aus, statt sich abzuschneiden.
+- Drei weitere Mechaniker auf der Karte.
+- Diese Liste. Du findest sie auch mit Rechtsklick auf das Symbol neben der Uhr.
+Geändert
+- Normale Kurven kosten keinen Lohn mehr. Nur längeres Rutschen zieht etwas ab,
+  höchstens 15 %.
+- Der Bonus vom Oldtimer geht nicht mehr nach zwei schnellen Kurven verloren.
+Behoben
+- Brücken zählen nicht mehr als Abzweigung der Straße darunter.
+- Die Grenzen der Regionen stimmen. Nangan beginnt nicht mehr mitten in Tokio.
+- Sirene und Auftragston blieben ab dem zweiten Mal manchmal stumm.
+- Vor jedem Blitzer warnt der Ton jetzt bei jeder Anfahrt, nicht nur beim ersten Mal.
+
+0.15.0 (30.12.2026)
+Neu
+- Alle 62 Figuren neu gezeichnet, die großen mit Händen und Gesten.
+
+0.14.0 (29.12.2026)
+Neu
+- Fertige Orte auf der ganzen Karte: 128 Lieferziele mit Namen, 14 Tankstellen,
+  19 Mechaniker und 30 Blitzer.
+- Aufträge in drei Längen, passend zum Tempo deines Autos. Die letzten Ziele
+  wiederholen sich nicht gleich.
+Behoben
+- Kurier bot eine Taxischicht an, sagte dann aber, es gebe keine Jobs in der Nähe.
+
+0.13.0 (29.12.2026)
+Neu
+- HUD und Menü komplett neu gestaltet, das Menü auch mit Tastatur bedienbar.
+- Die ersten Töne, in drei Lautstärken.
+- Design "Glas".
+- Kurier zeigt Preise in Credits an, umstellbar unter Einstellungen.
+Geändert
+- Eine Lieferung bringt jetzt bis zu drei Sterne statt fünf.
+
+0.12.1 (29.12.2026)
+Neu
+- Kurier läuft ohne schwarzes Fenster und liegt als Symbol auf dem Desktop.
+
+0.12.0 (29.12.2026)
+Neu
+- Zehn Lizenzen von PI 100 bis PI 999. Du beginnst mit einem Auto bis PI 100.
+- Dein Auto im Menü mit Klasse, PI und gemessenen Bestwerten.
+- "Karriere neu anfangen", der alte Stand wird aufgehoben.
+
+0.11.0 (29.12.2026)
+Neu
+- Kurier erkennt am Himmel, ob es im Spiel Nacht ist. Nachtschichten gibt es nur
+  noch bei Dunkelheit.
+- Kunden und Fahrgäste bestellen und reden passend zu ihrer Person.
+
+0.10.1 (29.12.2026)
+Neu
+- Gezeichnete Figuren, Gegenstände und eine eigene Schrift.
+- HUD und Menüseiten überarbeitet.
+
+0.9.0 (29.12.2026)
+Die erste Version als Programm (Kurier.exe). Mit dabei:
+- Aufträge, Taxischichten, Rennen, Konvois und Räuberjagd
+- Polizei, Blitzer, Tanken, Schäden, Werkstatt und Abschleppdienst
+- Firma mit Mitarbeitern, Schwarzmarkt und Kredit
+- Multiplayer im Heimnetz und über das Internet mit Raumcode
+- Unterstützung für AutoDrive

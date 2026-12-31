@@ -1,0 +1,83 @@
+﻿KURIER: für dich als Entwickler
+
+ORDNER
+Alles nach C:\fh6-kurier entpacken und vorhandene Dateien ersetzen. Der
+Spielstand ist nicht im Paket und bleibt. Neu im Paket sind die fertigen Orte:
+Ziele, Tankstellen, Mechaniker, Blitzer und Ortsnamen. Sie ersetzen deine alten.
+Aus älteren Versionen kannst du horizon_seiten.py, kurier_strassen.json und die
+Barlow-Dateien im Ordner schrift löschen, sie werden nicht mehr benutzt.
+
+STARTEN MIT PYTHON
+Start Entwickler.bat       Orte setzen
+Start.bat                  so wie ein Spieler
+Vorschau ohne Spiel.bat    HUD und Menü ohne Forza, speichert nichts
+
+KURIER ALS PROGRAMM
+1. Kurier beenden (F10), dann "Exe bauen.bat" doppelklicken.
+2. Danach liegt "Kurier" auf dem Desktop. Es läuft ohne schwarzes Fenster und
+   beendet sich mit F10 oder über das Symbol neben der Uhr.
+3. Im Ordner "fertig" liegt Kurier-0.16.0.zip zum Weitergeben. Die Karte wird
+   mit eingepackt.
+Nach jeder Änderung an Code oder Karte neu bauen. Die Versionsnummer steht in
+kurier_pfade.py. Was neu ist, kommt oben in CHANGELOG.txt, auf Nexus kannst du
+den Text dort in den Changelog kopieren.
+
+SPIELSTAND
+Dein Programm auf dem Desktop benutzt Spielstand und Karte aus C:\fh6-kurier und
+kann Orte setzen. Das kommt von der Datei entwickler.txt neben der Kurier.exe.
+Im Paket zum Weitergeben fehlt sie: Dort ist die Karte fest und gespeichert wird
+in %LOCALAPPDATA%\Kurier.
+
+ORTE UND STRASSEN
+Die Orte stammen aus einer Karte im Internet und sind auf etwa 20 Meter genau.
+Steht einer falsch, stell dich genau an die richtige Stelle, dann F7, Ort setzen:
+Er rückt hierher. Nochmal am selben Ort löscht ihn, beim Blitzer wechselt das
+Limit.
+Straßen stehen fertig in strassen.json: Wege von Kreuzung zu Kreuzung, Brücken
+ohne Verbindung nach unten, Einbahnstraßen und Feldwege markiert. Wo Straßen
+übereinander liegen, merkt sich Kurier beim Fahren die Höhe (kurier_hoehen.json).
+Grenzen der Gebiete stehen in kurier_orte.py unter GRENZEN.
+Namen der Ziele: kurier_ortsnamen.json, je Zeile [x, z, "Name"].
+Ein Ziel ohne Namen heißt wie sein Gebiet.
+
+WO WAS STEHT
+kurier_orte.py       Gebiete, Grenzen und Ortsnamen
+kurier_strassen.py   Navigation: Route planen, Ansagen
+kurier_stil.py       feste Farben, Bewegungen
+kurier_thema.py      Farben der Designs Hell, Dunkel, Glas und Eigenes
+kurier_stift.py      zeichnet mit Qt
+horizon_basis.py     Kacheln, Knöpfe, Balken, Tasten
+horizon_figuren.py   Figuren, Aufkleber, Stempel, PI-Plakette
+horizon_menue.py     Rahmen vom Menü, Maus und Tasten
+horizon_hub.py       die Reiter mit ihren Kacheln
+horizon_karriere.py, horizon_autos.py, horizon_firma.py, horizon_shop.py,
+horizon_online.py, horizon_optionen.py   die Seiten dahinter
+horizon_hud.py       alles beim Fahren
+kurier_ton.py        welcher Ton wann kommt
+In Texten zeichnet ⟦F7⟧ eine Taste. self.tasten.kappe("schnell") liefert die
+gerade eingestellte.
+
+NACHT PRÜFEN
+Reiter Orte, Zeile "Himmel": gemessene Helligkeit, Grenze und was Kurier erkannt
+hat. Fahr einmal bei Tag und einmal bei Nacht je zwei Minuten und vergleiche.
+Werte zum Einstellen stehen oben in kurier_himmel.py.
+
+LIZENZEN UND KLASSEN
+Grenzen, Preise und Level der Lizenzen stehen oben in fh6_kurier_v2.py. Klassen
+und ihre Farben stehen in kurier_klasse.py, das erwartete Tempo in kurier_pro.py.
+
+BILDER UND TÖNE TAUSCHEN
+Figur          PNG unter demselben Namen in bilder: durchsichtiger Hintergrund,
+               840 x 998 Pixel, Kopf oben in der Mitte. Wer welches Bild und
+               welchen Hintergrund hat, steht in kurier_bilder.py.
+Symbol         weiß auf durchsichtig, bilder/sym_name.png. Die Farbe kommt vom
+               Code.
+Ton            WAV mit 16 Bit, 48000 Hz, Stereo, gleicher Name in toene.
+
+NEXUS MODS
+Vor dem Veröffentlichen bei Horizon Club Scene fragen, ob du die Positionen aus
+ihrer Karte benutzen darfst, und bei forzagarage.com wegen der Straßenlinien.
+Beide in der Beschreibung nennen. Einzelheiten stehen in LIZENZEN.txt.
+KI-Nutzung angeben (AI-Generated Content), LIZENZEN.txt mitliefern, keine
+Logos, Bilder, Schriften oder Töne aus Forza benutzen und dazuschreiben, dass es
+ein inoffizielles Fanprojekt ist.

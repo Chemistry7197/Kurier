@@ -1,0 +1,105 @@
+﻿Orte auf der Karte (kurier_ziele, kurier_tankstellen, kurier_werkstaetten,
+kurier_blitzer, kurier_ortsnamen)
+Positionen aus der Community-Karte von Horizon Club Scene,
+https://horizonclubscene.com/map, Blitzer und einige Sehenswürdigkeiten aus der
+FH6 Live Map, https://github.com/vasyadiagnost/Forza-Horizon-6-Live-Map.
+Übernommen sind nur die Koordinaten, geprüft und teils verschoben. Die deutschen
+Namen sind eigene. Eine ausdrückliche Lizenz nennt die Karte nicht, vor einer
+Veröffentlichung bitte dort nachfragen.
+
+
+Autonamen (autos.json)
+Quelle: https://github.com/TheBanHammer/fh6-tel, Datei fh6-car-ordinals.json
+
+MIT License
+
+Copyright (c) 2025 BanHammer
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+
+
+PySide6 und Qt
+Copyright The Qt Company Ltd. Lizenz: GNU LGPL Version 3
+https://www.gnu.org/licenses/lgpl-3.0.html
+Quellcode: https://code.qt.io/cgit/pyside/pyside-setup.git
+Die Qt-Dateien liegen unverändert im Ordner _internal/PySide6 und dürfen durch
+eigene Fassungen ersetzt werden.
+
+Python
+Copyright Python Software Foundation. Lizenz: PSF License
+https://docs.python.org/3/license.html
+
+Schriften Kurier Text, Fett, Titel und Zahl (Ordner schrift)
+Gekürzte und umbenannte Fassungen von Inter 4.0
+Copyright 2016 The Inter Project Authors, https://github.com/rsms/inter
+Lizenz: SIL Open Font License 1.1, voller Text in schrift/OFL.txt
+
+Einfarbige Symbole (bilder/sym_*.png), ein Teil davon aus Phosphor Icons
+Quelle: https://github.com/phosphor-icons/core
+
+MIT License
+
+Copyright (c) 2023 Phosphor Icons
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+
+Japanische Schriftzeichen in einigen Bildern
+Gezeichnet mit Noto Sans CJK JP, Copyright 2014-2021 Adobe
+Lizenz: SIL Open Font License 1.1
+
+Figuren, Hintergründe, Aufkleber, Stempel, Muster und Logo (Ordner bilder)
+Eigene Zeichnungen für Kurier, mit Hilfe von KI per Programmcode gezeichnet.
+
+Straßennetz (strassen.json)
+Straßenlinien aus dem Projekt forza-infotainment von KlibrDM,
+https://github.com/KlibrDM/forza-infotainment
+Copyright (c) 2026 Forza Infotainment contributors, MIT-Lizenz (Text oben).
+Das Projekt hat die Linien von https://forzagarage.com/map übernommen.
+Für Kurier bearbeitet: Kreuzungen verbunden, Brücken getrennt, doppelte Linien
+entfernt. Ob eine Stelle Brücke, Kreuzung, Einbahnstraße oder Feldweg ist, wurde
+mit dem öffentlichen Projekt FeverKing/fh6map abgeglichen. Dessen
+Straßen und Höhen sind nicht enthalten.
+
+Grenzen der Gebiete (kurier_orte.py)
+Aus dem Projekt LazyForza, https://github.com/Laz22y/LazyForza
+Copyright (c) 2026 Laz2y, MIT-Lizenz (Text oben). Dort von Bildern der
+Spielkarte abgezeichnet.
+
+Töne (Ordner toene)
+Eigene Töne für Kurier, mit Hilfe von KI per Programmcode erzeugt.
+
+Forza Horizon ist eine Marke von Microsoft. Kurier ist ein inoffizielles
+Fanprojekt und enthält keine Dateien, Bilder, Schriften, Logos oder Töne aus
+dem Spiel.
