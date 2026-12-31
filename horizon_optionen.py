@@ -41,6 +41,8 @@ ANZEIGE = {
             "Klicks im Menü, Geld, Sterne, Funk und Warnungen."),
     "bewegung": ("Bewegter Hintergrund", *AN_AUS,
                  "Das Paketmuster im Menü wandert langsam weiter."),
+    "discord": ("Discord-Status", *AN_AUS,
+                "Zeigt auf Discord dein Gebiet, deinen Auftrag und dein Auto."),
 }
 SPIEL = {
     "himmel": ("Nacht erkennen", ["auto", "hand"], ["Automatisch", "Von Hand"],

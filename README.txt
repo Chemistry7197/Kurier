@@ -75,6 +75,11 @@ Settings, Game. When something is broken, Kurier taps the brake key in Forza. Th
 brake has to be on S on the keyboard, otherwise change it under Controls. Nothing
 happens in races. Not approved by Forza, use at your own risk.
 
+DISCORD STATUS
+If Discord is running, it shows your region, your job and your car, for example
+"Discovering Hokubu". Room codes are never shown. Turn it off under Settings,
+Display, Discord status.
+
 WHAT KURIER DOES NOT DO
 It does not change game files, read memory or modify the game. It reads the data
 that Forza itself sends through Data Out. Every few seconds it also measures how

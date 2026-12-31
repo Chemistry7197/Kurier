@@ -1585,5 +1585,7 @@
 "Im Raum, noch niemand da": "In the room, nobody here yet",
 "Keine Verbindung, neuer Versuch läuft …": "No connection, trying again …",
 "Verbinde …": "Connecting …",
-"{}x {}": "{}x {}"
+"{}x {}": "{}x {}",
+"Discord-Status": "Discord status",
+"Zeigt auf Discord dein Gebiet, deinen Auftrag und dein Auto.": "Shows your region, your job and your car on Discord."
 }

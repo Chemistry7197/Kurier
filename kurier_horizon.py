@@ -27,6 +27,7 @@ import horizon_design as design
 import kurier_bilder
 import kurier_chauffeur
 import kurier_demo
+import kurier_discord
 import kurier_himmel
 import kurier_hud
 import kurier_mp
@@ -393,6 +394,7 @@ def main():
         d.modus_zeigen()
     d.kopieren = lambda text: app.clipboard().setText(text)
     d.einfuegen = lambda: app.clipboard().text()
+    discord = kurier_discord.Discord()
     letztes = [0.0]  # wann kamen zuletzt Fahrdaten?
     wieder = [0.0]  # wann ging es nach einer Pause weiter?
     sichtbar = [True]
@@ -573,6 +575,8 @@ def main():
                 fehler_melden(*sys.exc_info())
                 spiel.himmel.schwarz = kurier_himmel.BLIND
                 zeiten["himmel"] = jetzt + 3600
+        if not probe:
+            discord.takt(jetzt, spiel, letztes[0], d.netz)
         d.zu_fertig()
         if d.offen and not menue.isVisible():
             if spiel.opt["thema"] == "glas":

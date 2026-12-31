@@ -16,7 +16,7 @@ KURIER ALS PROGRAMM
 1. Kurier beenden (F10), dann "Exe bauen.bat" doppelklicken.
 2. Danach liegt "Kurier" auf dem Desktop. Es läuft ohne schwarzes Fenster und
    beendet sich mit F10 oder über das Symbol neben der Uhr.
-3. Im Ordner "fertig" liegt Kurier-0.17.0.zip zum Weitergeben. Die Karte wird
+3. Im Ordner "fertig" liegt Kurier-0.18.0.zip zum Weitergeben. Die Karte wird
    mit eingepackt.
 Nach jeder Änderung an Code oder Karte neu bauen. Die Versionsnummer steht in
 kurier_pfade.py. Was neu ist, kommt oben in CHANGELOG.txt.
@@ -53,6 +53,7 @@ horizon_hub.py       die Reiter mit ihren Kacheln
 horizon_karriere.py, horizon_autos.py, horizon_firma.py, horizon_shop.py,
 horizon_online.py, horizon_optionen.py   die Seiten dahinter
 horizon_hud.py       alles beim Fahren
+kurier_discord.py    Discord-Status, APP_ID aus dem Discord Developer Portal
 kurier_ton.py        welcher Ton wann kommt
 In Texten zeichnet ⟦F7⟧ eine Taste. self.tasten.kappe("schnell") liefert die
 gerade eingestellte.

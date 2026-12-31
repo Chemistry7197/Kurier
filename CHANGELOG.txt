@@ -3,6 +3,12 @@ Newest version first. Deutsch steht weiter unten.
 
 ==================== ENGLISH ====================
 
+0.18.0 (2026-12-31)
+New
+- Discord status: your friends see where you are, for example "Discovering
+  Hokubu", what you deliver and which car you drive. Turn it off under Settings,
+  Display, Discord status.
+
 0.17.0 (2026-12-31)
 New
 - Kurier now speaks English, German, Spanish, French and Portuguese: menu, HUD
@@ -49,6 +55,12 @@ Fixed
 Older versions are listed in the German part.
 
 ==================== DEUTSCH ====================
+
+0.18.0 (31.12.2026)
+Neu
+- Discord-Status: Deine Freunde sehen, wo du bist, zum Beispiel "Discovering
+  Hokubu", was du lieferst und welches Auto du fährst. Abschalten kannst du das
+  unter Einstellungen, Anzeige, Discord-Status.
 
 0.17.0 (31.12.2026)
 Neu

@@ -77,6 +77,11 @@ Einstellungen, Spiel. Kurier tippt dann bei Schäden die Bremstaste in Forza an.
 Die Bremse muss dort auf der Tastatur auf S liegen, sonst unter Steuerung ändern.
 In Rennen passiert nichts. Von Forza nicht bestätigt, Nutzung auf eigenes Risiko.
 
+DISCORD-STATUS
+Läuft Discord, zeigt es dein Gebiet, deinen Auftrag und dein Auto, zum Beispiel
+"Discovering Hokubu". Raumcodes stehen dort nie. Ausschalten: Einstellungen,
+Anzeige, Discord-Status.
+
 WAS KURIER NICHT TUT
 Es ändert keine Spieldateien, liest keinen Speicher und verändert das Spiel nicht.
 Es liest die Daten, die Forza über Data Out selbst sendet. Dazu misst es alle paar
