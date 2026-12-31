@@ -1,9 +1,9 @@
 # Builds Kurier.exe on Windows, tests it and puts it into a draft release.
-# Start: push a tag such as v0.17.0. Nothing is public until you press "Publish".
+# Start: Actions, Release, "Run workflow". Nothing is public until you press
+# "Publish release" on the draft.
 name: Release
 on:
-  push:
-    tags: ["v*"]
+  workflow_dispatch:
 permissions:
   contents: write
 jobs:
@@ -24,8 +24,10 @@ jobs:
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
+          $version = python -c "import kurier_pfade; print(kurier_pfade.VERSION)"
           python .github/notes.py > notes.md
-          gh release create $env:GITHUB_REF_NAME (Get-Item fertig/Kurier-*.zip).FullName --draft --verify-tag --title "Kurier $($env:GITHUB_REF_NAME.TrimStart('v'))" --notes-file notes.md
+          gh release create "v$version" (Get-Item fertig/Kurier-*.zip).FullName --draft --target $env:GITHUB_SHA --title "Kurier $version" --notes-file notes.md
+          if ($LASTEXITCODE) { exit 1 }
       - name: Keep the logs if something fails
         if: failure()
         uses: actions/upload-artifact@v4
